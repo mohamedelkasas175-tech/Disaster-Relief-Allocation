@@ -1,0 +1,13 @@
+scenario_id,depot_id,resource_id,unit,unit_weight_kg,available_qty
+baseline,D01,water,liter,1,48467
+baseline,D01,food,meal_pack,0.5,19386
+baseline,D01,medical,first_aid_kit,1,198
+demand_surge,D01,water,liter,1,48467
+demand_surge,D01,food,meal_pack,0.5,19386
+demand_surge,D01,medical,first_aid_kit,1,198
+supply_shortage,D01,water,liter,1,31361
+supply_shortage,D01,food,meal_pack,0.5,12544
+supply_shortage,D01,medical,first_aid_kit,1,128
+road_closure,D01,water,liter,1,48467
+road_closure,D01,food,meal_pack,0.5,19386
+road_closure,D01,medical,first_aid_kit,1,198

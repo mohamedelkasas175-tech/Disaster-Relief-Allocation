@@ -1,0 +1,41 @@
+scenario_id,region_id,region_name,population,affected_people,priority_score,accessible,distance_km,delivery_time_minutes,transport_cost_per_trip,route_capacity_kg
+baseline,R01,Northbank,2600,1430,5,1,18,47,39.6,4000
+baseline,R02,Canal East,1800,684,3,1,26,59,49.2,4000
+baseline,R03,Old Market,3100,1426,4,1,12,38,32.4,4000
+baseline,R04,Low Fields,2300,1633,5,1,37,76,62.4,4000
+baseline,R05,West Ridge,1450,276,2,1,42,83,68.4,4000
+baseline,R06,South Crossing,2900,1827,5,1,56,104,85.2,4000
+baseline,R07,Palm Grove,1600,512,3,1,48,92,75.6,4000
+baseline,R08,Hill View,2100,504,2,1,64,116,94.8,4000
+baseline,R09,River Bend,3400,2312,5,1,71,127,103.2,4000
+baseline,R10,East Gate,1950,800,4,1,33,70,57.6,4000
+demand_surge,R01,Northbank,2600,1859,5,1,18,47,39.6,4000
+demand_surge,R02,Canal East,1800,890,3,1,26,59,49.2,4000
+demand_surge,R03,Old Market,3100,1854,4,1,12,38,32.4,4000
+demand_surge,R04,Low Fields,2300,2123,5,1,37,76,62.4,4000
+demand_surge,R05,West Ridge,1450,359,2,1,42,83,68.4,4000
+demand_surge,R06,South Crossing,2900,2376,5,1,56,104,85.2,4000
+demand_surge,R07,Palm Grove,1600,666,3,1,48,92,75.6,4000
+demand_surge,R08,Hill View,2100,656,2,1,64,116,94.8,4000
+demand_surge,R09,River Bend,3400,3006,5,1,71,127,103.2,4000
+demand_surge,R10,East Gate,1950,1040,4,1,33,70,57.6,4000
+supply_shortage,R01,Northbank,2600,1430,5,1,18,47,39.6,4000
+supply_shortage,R02,Canal East,1800,684,3,1,26,59,49.2,4000
+supply_shortage,R03,Old Market,3100,1426,4,1,12,38,32.4,4000
+supply_shortage,R04,Low Fields,2300,1633,5,1,37,76,62.4,4000
+supply_shortage,R05,West Ridge,1450,276,2,1,42,83,68.4,4000
+supply_shortage,R06,South Crossing,2900,1827,5,1,56,104,85.2,4000
+supply_shortage,R07,Palm Grove,1600,512,3,1,48,92,75.6,4000
+supply_shortage,R08,Hill View,2100,504,2,1,64,116,94.8,4000
+supply_shortage,R09,River Bend,3400,2312,5,1,71,127,103.2,4000
+supply_shortage,R10,East Gate,1950,800,4,1,33,70,57.6,4000
+road_closure,R01,Northbank,2600,1430,5,1,18,47,39.6,4000
+road_closure,R02,Canal East,1800,684,3,1,26,59,49.2,4000
+road_closure,R03,Old Market,3100,1426,4,1,12,38,32.4,4000
+road_closure,R04,Low Fields,2300,1633,5,0,,,,0
+road_closure,R05,West Ridge,1450,276,2,1,42,83,68.4,4000
+road_closure,R06,South Crossing,2900,1827,5,1,84,222,118.8,2600
+road_closure,R07,Palm Grove,1600,512,3,1,48,92,75.6,4000
+road_closure,R08,Hill View,2100,504,2,1,96,251,133.2,2600
+road_closure,R09,River Bend,3400,2312,5,0,,,,0
+road_closure,R10,East Gate,1950,800,4,1,33,70,57.6,4000
