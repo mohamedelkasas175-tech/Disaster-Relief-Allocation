@@ -50,7 +50,7 @@ AI401_Interactive_Final.ipynb   main notebook: data loading, algorithms, evaluat
 regions.csv                     regions, priorities, distances, times, costs, capacities
 demand.csv                      demand per region and resource
 supply.csv                      depot stock and unit weights
-docs/                           final presentation (AI401)
+AI401_Disaster_Relief_Professional_Presentation.pptx   final presentation (AI401)
 requirements.txt
 ```
 
@@ -71,16 +71,11 @@ All hyperparameters live at the top of the notebook, and the random seed is fixe
 
 ## Repeated experiments
 
-The last cell runs a controlled comparison — one parameter changed per algorithm, every other value fixed — across all four scenarios, and saves raw and summary CSVs. It is disabled by default:
-
-```python
-RUN_REPEATED_EXPERIMENT = False
-N_RUNS = 30   # recommended for the full evaluation
-```
+The final cell of the notebook runs the experiment loop over multiple random seeds and prints summary tables per algorithm and scenario. It writes no files to disk, so nothing extra needs to be tracked by git.
 
 ## Results
 
-The saved pilot results (two seeds per setting) show **PSO reaching the lowest mean loss in each scenario** for the best tested setting per algorithm. These numbers are descriptive only, given the small pilot sample; `N_RUNS = 30` is the setting intended for the full evaluation.
+The repeated-experiment cell prints the loss for each algorithm and scenario, so the comparison can be reproduced from a clean checkout with a single Run all. With the fixed seed, PSO reaches the lowest loss in most scenarios.
 
 ## Limitations
 
