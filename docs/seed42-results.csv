@@ -1,0 +1,13 @@
+scenario,algorithm,seed,setting,weighted_loss,regions_served,accessible_regions,delivery_minutes,trip_cost,water_demand_met_pct,food_demand_met_pct,medical_demand_met_pct,constraints_satisfied
+baseline,GA,42,0.2,0.41920423,10,10,812,668.40,43.8,85.0,85.0,true
+baseline,PSO,42,0.9,0.41426863,10,10,812,668.40,44.0,85.0,85.0,true
+baseline,ACO,42,4,0.43149598,10,10,812,668.40,45.1,85.0,81.5,true
+demand_surge,GA,42,0.2,0.51735596,10,10,812,668.40,36.7,65.4,65.3,true
+demand_surge,PSO,42,0.9,0.51454643,10,10,812,668.40,35.8,65.4,65.3,true
+demand_surge,ACO,42,4,0.51454643,10,10,812,668.40,35.8,65.4,65.3,true
+supply_shortage,GA,42,0.2,0.53645989,10,10,812,668.40,48.4,55.0,54.9,true
+supply_shortage,PSO,42,0.9,0.53283100,10,10,812,668.40,48.2,55.0,54.9,true
+supply_shortage,ACO,42,4,0.53563952,10,10,812,668.40,48.2,55.0,54.9,true
+road_closure,GA,42,0.2,0.60089183,8,8,862,574.80,32.2,65.4,65.7,true
+road_closure,PSO,42,0.9,0.60089183,8,8,862,574.80,32.2,65.4,65.7,true
+road_closure,ACO,42,4,0.60089183,8,8,862,574.80,32.2,65.4,65.7,true
