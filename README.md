@@ -128,6 +128,16 @@ The displayed delivery minutes are **summed modeled route times, not total elaps
 | **PSO** | Continuous resource-by-region position matrix, stable `argsort` converts scores to orders | Velocity update with personal/swarm best and decaying inertia | Particles 40, iterations 80, inertia 0.90→0.40, personal/swarm coefficients 2 |
 | **ACO** | Pheromone transition tables with a start row per resource | Probability-weighted sampling using pheromone and regional priorities; top-ant reinforcement | Ants 40, rounds 81, top ants 4, scheduled alpha/beta/evaporation |
 
+### Algorithms in motion
+
+These original looping illustrations explain the search mechanics. They use simplified region-order examples and a 2D swarm metaphor; they are **conceptual visualizations, not measured traces** of the benchmark.
+
+| Algorithm & mechanism | Animated explanation |
+| --- | --- |
+| **Genetic Algorithm (GA)** — fitter candidate orders are selected, crossed over, mutated and evaluated. The preserved segment and swapped region positions illustrate the actual permutation-based representation. | <img src="docs/animations/genetic-algorithm.gif" alt="Animated genetic algorithm: parent selection, order crossover, swap mutation, and loss evaluation" width="440"> |
+| **Particle Swarm Optimization (PSO)** — particles update their velocities using personal and swarm bests. The flocking animation represents convergence in a continuous search space; position scores are then sorted into region orders. | <img src="docs/animations/particle-swarm-optimization.gif" alt="Animated swarm particles flying toward personal and swarm best positions and decoding scores into region orders" width="440"> |
+| **Ant Colony Optimization (ACO)** — ants sample candidate sequences, evaluate them, reinforce promising transitions and evaporate pheromone. The trails represent sampling weights, not real vehicle routes. | <img src="docs/animations/ant-colony-optimization.gif" alt="Animated ants exploring region sequences and reinforcing pheromone trails" width="440"> |
+
 Using the same decoder and objective isolates differences in the algorithms' searches within this model. Search budgets and implementations are similar in scale but not identical in computation cost; this is not a runtime-normalized benchmark.
 
 ## Verified results
@@ -186,6 +196,7 @@ Disaster-Relief-Allocation/
 ├── requirements.txt                              # Python dependencies
 ├── AI401_Disaster_Relief_Professional_Presentation.pptx
 └── docs/
+    ├── animations/                               # Original algorithm explainer GIFs
     ├── screenshots/                              # Actual-result panel snapshots and comparison chart
     └── seed42-results.csv                         # Reproduced results for 12 combinations
 ```
